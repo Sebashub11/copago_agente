@@ -1,0 +1,581 @@
+{
+  "moneda": "USD",
+  "costos_consulta_base": {
+    "Medicina General": 40,
+    "Cardiología": 80,
+    "Gastroenterología": 75,
+    "Traumatología": 70,
+    "Neurología": 90,
+    "Otorrinolaringología": 60,
+    "Oftalmología": 65,
+    "Neumología": 75,
+    "Urología": 70,
+    "Ginecología": 65,
+    "Dermatología": 60,
+    "Psicología": 55,
+    "Pediatría": 45,
+    "Endocrinología": 80,
+    "Reumatología": 85
+  },
+  "pacientes": {
+    "1712345678": {
+      "nombre": "Ana López",
+      "plan": "Plan Básico",
+      "estado_poliza": "Activa",
+      "numero_poliza": "POL-2024-00101",
+      "ubicacion": "Norte de Quito",
+      "ultima_cita": {
+        "hospital": "hospital_metropolitano",
+        "hospital_nombre": "Hospital Metropolitano",
+        "especialidad": "Cardiología",
+        "doctor": "Dr. Eduardo Vásquez"
+      }
+    },
+    "2233445566": {
+      "nombre": "María Fernanda Gómez",
+      "plan": "Plan Estándar",
+      "estado_poliza": "Activa",
+      "numero_poliza": "POL-2024-00234",
+      "ubicacion": "Valle de los Chillos",
+      "ultima_cita": {
+        "hospital": "hospital_de_los_valles",
+        "hospital_nombre": "Hospital de los Valles",
+        "especialidad": "Gastroenterología",
+        "doctor": "Dra. Silvia Calero"
+      }
+    },
+    "0998765432": {
+      "nombre": "Carlos Mendoza",
+      "plan": "Plan Premium",
+      "estado_poliza": "Activa",
+      "numero_poliza": "POL-2024-00389",
+      "ubicacion": "Centro Norte de Quito",
+      "ultima_cita": {
+        "hospital": "clinica_pichincha",
+        "hospital_nombre": "Clínica Pichincha",
+        "especialidad": "Medicina General",
+        "doctor": "Dra. Mónica Guamán"
+      }
+    },
+    "1122334455": {
+      "nombre": "Luis Pérez",
+      "plan": "Plan Básico",
+      "estado_poliza": "Inactiva",
+      "numero_poliza": "POL-2023-00412",
+      "ubicacion": "Sur de Quito",
+      "ultima_cita": null
+    },
+    "0501234567": {
+      "nombre": "Sofía Herrera",
+      "plan": "Plan Estándar",
+      "estado_poliza": "Activa",
+      "numero_poliza": "POL-2024-00567",
+      "ubicacion": "Cumbayá",
+      "ultima_cita": {
+        "hospital": "hospital_de_los_chillos",
+        "hospital_nombre": "Hospital de los Chillos",
+        "especialidad": "Traumatología",
+        "doctor": "Dr. Patricio Jácome"
+      }
+    }
+  },
+  "seguros": {
+    "Plan Básico": {
+      "coberturas": {
+        "Medicina General": {
+          "copago_fijo": 15,
+          "porcentaje_cobertura": 0.6
+        },
+        "Cardiología": {
+          "copago_fijo": 30,
+          "porcentaje_cobertura": 0.5
+        },
+        "Gastroenterología": {
+          "copago_fijo": 30,
+          "porcentaje_cobertura": 0.5
+        },
+        "Traumatología": {
+          "copago_fijo": 30,
+          "porcentaje_cobertura": 0.5
+        },
+        "Neurología": {
+          "copago_fijo": 35,
+          "porcentaje_cobertura": 0.5
+        },
+        "Otorrinolaringología": {
+          "copago_fijo": 25,
+          "porcentaje_cobertura": 0.5
+        },
+        "Oftalmología": {
+          "copago_fijo": 25,
+          "porcentaje_cobertura": 0.5
+        },
+        "Neumología": {
+          "copago_fijo": 30,
+          "porcentaje_cobertura": 0.5
+        },
+        "Urología": {
+          "copago_fijo": 30,
+          "porcentaje_cobertura": 0.5
+        },
+        "Ginecología": {
+          "copago_fijo": 25,
+          "porcentaje_cobertura": 0.6
+        },
+        "Dermatología": {
+          "copago_fijo": 30,
+          "porcentaje_cobertura": 0.5
+        },
+        "Psicología": {
+          "copago_fijo": 25,
+          "porcentaje_cobertura": 0.5
+        },
+        "Pediatría": {
+          "copago_fijo": 15,
+          "porcentaje_cobertura": 0.65
+        },
+        "Endocrinología": {
+          "copago_fijo": 30,
+          "porcentaje_cobertura": 0.5
+        },
+        "Reumatología": {
+          "copago_fijo": 30,
+          "porcentaje_cobertura": 0.5
+        }
+      }
+    },
+    "Plan Estándar": {
+      "coberturas": {
+        "Medicina General": {
+          "copago_fijo": 10,
+          "porcentaje_cobertura": 0.75
+        },
+        "Cardiología": {
+          "copago_fijo": 20,
+          "porcentaje_cobertura": 0.7
+        },
+        "Gastroenterología": {
+          "copago_fijo": 20,
+          "porcentaje_cobertura": 0.7
+        },
+        "Traumatología": {
+          "copago_fijo": 20,
+          "porcentaje_cobertura": 0.7
+        },
+        "Neurología": {
+          "copago_fijo": 25,
+          "porcentaje_cobertura": 0.65
+        },
+        "Otorrinolaringología": {
+          "copago_fijo": 15,
+          "porcentaje_cobertura": 0.7
+        },
+        "Oftalmología": {
+          "copago_fijo": 15,
+          "porcentaje_cobertura": 0.7
+        },
+        "Neumología": {
+          "copago_fijo": 20,
+          "porcentaje_cobertura": 0.7
+        },
+        "Urología": {
+          "copago_fijo": 20,
+          "porcentaje_cobertura": 0.7
+        },
+        "Ginecología": {
+          "copago_fijo": 15,
+          "porcentaje_cobertura": 0.75
+        },
+        "Dermatología": {
+          "copago_fijo": 20,
+          "porcentaje_cobertura": 0.7
+        },
+        "Psicología": {
+          "copago_fijo": 20,
+          "porcentaje_cobertura": 0.65
+        },
+        "Pediatría": {
+          "copago_fijo": 10,
+          "porcentaje_cobertura": 0.75
+        },
+        "Endocrinología": {
+          "copago_fijo": 20,
+          "porcentaje_cobertura": 0.7
+        },
+        "Reumatología": {
+          "copago_fijo": 20,
+          "porcentaje_cobertura": 0.7
+        }
+      }
+    },
+    "Plan Premium": {
+      "coberturas": {
+        "Medicina General": {
+          "copago_fijo": 0,
+          "porcentaje_cobertura": 1.0
+        },
+        "Cardiología": {
+          "copago_fijo": 10,
+          "porcentaje_cobertura": 0.9
+        },
+        "Gastroenterología": {
+          "copago_fijo": 10,
+          "porcentaje_cobertura": 0.9
+        },
+        "Traumatología": {
+          "copago_fijo": 10,
+          "porcentaje_cobertura": 0.9
+        },
+        "Neurología": {
+          "copago_fijo": 15,
+          "porcentaje_cobertura": 0.85
+        },
+        "Otorrinolaringología": {
+          "copago_fijo": 10,
+          "porcentaje_cobertura": 0.9
+        },
+        "Oftalmología": {
+          "copago_fijo": 10,
+          "porcentaje_cobertura": 0.9
+        },
+        "Neumología": {
+          "copago_fijo": 10,
+          "porcentaje_cobertura": 0.9
+        },
+        "Urología": {
+          "copago_fijo": 10,
+          "porcentaje_cobertura": 0.9
+        },
+        "Ginecología": {
+          "copago_fijo": 5,
+          "porcentaje_cobertura": 0.95
+        },
+        "Dermatología": {
+          "copago_fijo": 10,
+          "porcentaje_cobertura": 0.9
+        },
+        "Psicología": {
+          "copago_fijo": 10,
+          "porcentaje_cobertura": 0.85
+        },
+        "Pediatría": {
+          "copago_fijo": 0,
+          "porcentaje_cobertura": 1.0
+        },
+        "Endocrinología": {
+          "copago_fijo": 10,
+          "porcentaje_cobertura": 0.9
+        },
+        "Reumatología": {
+          "copago_fijo": 10,
+          "porcentaje_cobertura": 0.9
+        }
+      }
+    }
+  },
+  "hospitales": {
+    "hospital_metropolitano": {
+      "nombre": "Hospital Metropolitano",
+      "sector": "Norte de Quito",
+      "multiplicador_precio": 1.5,
+      "doctores": {
+        "Medicina General": [
+          "Dr. Rodrigo Andrade",
+          "Dra. Valeria Cisneros"
+        ],
+        "Cardiología": [
+          "Dr. Eduardo Vásquez",
+          "Dra. Lorena Rivadeneira"
+        ],
+        "Gastroenterología": [
+          "Dr. Patricio Salazar",
+          "Dra. Gabriela Benítez"
+        ],
+        "Traumatología": [
+          "Dr. Hernán Morales",
+          "Dra. Cristina Espinoza"
+        ],
+        "Neurología": [
+          "Dr. Iván Chiriboga",
+          "Dra. Mónica Larrea"
+        ],
+        "Otorrinolaringología": [
+          "Dra. Sandra Naranjo"
+        ],
+        "Oftalmología": [
+          "Dr. Felipe Aguirre",
+          "Dra. Paola Cevallos"
+        ],
+        "Neumología": [
+          "Dr. Mauricio Proaño"
+        ],
+        "Urología": [
+          "Dr. Gonzalo Jaramillo"
+        ],
+        "Ginecología": [
+          "Dra. Isabel Vinueza",
+          "Dra. Carmen Mosquera"
+        ],
+        "Dermatología": [
+          "Dra. Ana Herrera"
+        ],
+        "Psicología": [
+          "Dr. Sebastián Guerrero",
+          "Dra. Daniela Suárez"
+        ],
+        "Pediatría": [
+          "Dra. Rosa Córdova",
+          "Dr. Andrés Mena"
+        ],
+        "Endocrinología": [
+          "Dra. Lucía Pazmiño"
+        ],
+        "Reumatología": [
+          "Dr. Diego Alvarado"
+        ]
+      }
+    },
+    "hospital_de_los_valles": {
+      "nombre": "Hospital de los Valles",
+      "sector": "Valle de los Chillos",
+      "multiplicador_precio": 1.3,
+      "doctores": {
+        "Medicina General": [
+          "Dr. Javier Enríquez",
+          "Dra. Patricia Lema"
+        ],
+        "Cardiología": [
+          "Dr. Alfonso Cárdenas",
+          "Dra. Verónica Játiva"
+        ],
+        "Gastroenterología": [
+          "Dr. Nelson Viteri",
+          "Dra. Silvia Calero"
+        ],
+        "Traumatología": [
+          "Dr. Byron Chávez",
+          "Dra. Adriana Pozo"
+        ],
+        "Otorrinolaringología": [
+          "Dr. Fabián Trujillo"
+        ],
+        "Oftalmología": [
+          "Dra. Karina Villacís"
+        ],
+        "Neumología": [
+          "Dr. Esteban Rosero"
+        ],
+        "Urología": [
+          "Dr. Marcelo Ulloa"
+        ],
+        "Ginecología": [
+          "Dra. Fernanda Landázuri",
+          "Dra. Gloria Recalde"
+        ],
+        "Dermatología": [
+          "Dr. Ramón Bastidas"
+        ],
+        "Pediatría": [
+          "Dr. Hugo Medina",
+          "Dra. Lorena Santamaría"
+        ]
+      }
+    },
+    "clinica_pichincha": {
+      "nombre": "Clínica Pichincha",
+      "sector": "Centro Norte de Quito",
+      "multiplicador_precio": 1.2,
+      "doctores": {
+        "Medicina General": [
+          "Dra. Mónica Guamán",
+          "Dr. Raúl Palacios"
+        ],
+        "Cardiología": [
+          "Dr. Víctor Caicedo",
+          "Dra. Alexandra Núñez"
+        ],
+        "Gastroenterología": [
+          "Dr. Marco Flores",
+          "Dra. Paola Romero"
+        ],
+        "Traumatología": [
+          "Dr. Rodrigo Peñafiel",
+          "Dra. Jenny Gómez"
+        ],
+        "Otorrinolaringología": [
+          "Dra. Miriam Bastidas"
+        ],
+        "Oftalmología": [
+          "Dr. Carlos Dávila"
+        ],
+        "Neumología": [
+          "Dra. Elena Villanueva"
+        ],
+        "Urología": [
+          "Dr. Álvaro Cabrera"
+        ],
+        "Ginecología": [
+          "Dra. Nathaly Mejía",
+          "Dra. Diana Cárdenas"
+        ],
+        "Dermatología": [
+          "Dra. Laura Espín"
+        ],
+        "Pediatría": [
+          "Dra. Sofía Almeida",
+          "Dr. Germán Tapia"
+        ]
+      }
+    },
+    "hospital_eugenio_espejo": {
+      "nombre": "Hospital Eugenio Espejo",
+      "sector": "Centro Norte de Quito",
+      "multiplicador_precio": 1.0,
+      "doctores": {
+        "Medicina General": [
+          "Dr. Oswaldo Ramos",
+          "Dra. Martha Tipán"
+        ],
+        "Cardiología": [
+          "Dr. Fernando Durán",
+          "Dra. Susana Lasso"
+        ],
+        "Gastroenterología": [
+          "Dr. Guillermo Oña",
+          "Dra. Beatriz Páez"
+        ],
+        "Traumatología": [
+          "Dr. Cristóbal Morejón",
+          "Dra. Rocío Varela"
+        ],
+        "Neurología": [
+          "Dra. Irma Chacón"
+        ],
+        "Otorrinolaringología": [
+          "Dr. Augusto Reinoso"
+        ],
+        "Oftalmología": [
+          "Dra. Dolores Campaña"
+        ],
+        "Neumología": [
+          "Dr. Rubén Loaiza"
+        ],
+        "Urología": [
+          "Dr. Humberto Noboa"
+        ],
+        "Ginecología": [
+          "Dra. Esperanza Intriago",
+          "Dra. Nancy Bonilla"
+        ],
+        "Dermatología": [
+          "Dr. Saúl Barriga"
+        ],
+        "Psicología": [
+          "Dra. Consuelo Segovia"
+        ],
+        "Pediatría": [
+          "Dr. Édison Pinto",
+          "Dra. Yolanda Pacheco"
+        ],
+        "Endocrinología": [
+          "Dra. Inés Heredia"
+        ],
+        "Reumatología": [
+          "Dr. Leandro Obando"
+        ]
+      }
+    },
+    "hospital_pablo_arturo_suarez": {
+      "nombre": "Hospital Pablo Arturo Suárez",
+      "sector": "Sur de Quito",
+      "multiplicador_precio": 1.0,
+      "doctores": {
+        "Medicina General": [
+          "Dr. Bolívar Quinatoa",
+          "Dra. Mirtha Cusco"
+        ],
+        "Cardiología": [
+          "Dr. Amable Simbaña",
+          "Dra. Elena Cóndor"
+        ],
+        "Gastroenterología": [
+          "Dr. Wilson Llumipanta",
+          "Dra. Rosa Tipanluisa"
+        ],
+        "Traumatología": [
+          "Dr. Segundo Iza",
+          "Dra. Mariana Guaña"
+        ],
+        "Otorrinolaringología": [
+          "Dr. Jaime Tituaña"
+        ],
+        "Oftalmología": [
+          "Dra. Carmen Farinango"
+        ],
+        "Neumología": [
+          "Dr. Manuel Chicaiza"
+        ],
+        "Urología": [
+          "Dr. Jorge Cacuango"
+        ],
+        "Ginecología": [
+          "Dra. Yolanda Amaguaña",
+          "Dra. Blanca Ulcuango"
+        ],
+        "Dermatología": [
+          "Dr. Franklin Perugachi"
+        ],
+        "Pediatría": [
+          "Dr. Roberto Aigaje",
+          "Dra. Sandra Catucuamba"
+        ]
+      }
+    },
+    "hospital_de_los_chillos": {
+      "nombre": "Hospital de los Chillos",
+      "sector": "Cumbayá",
+      "multiplicador_precio": 1.1,
+      "doctores": {
+        "Medicina General": [
+          "Dr. Santiago Balseca",
+          "Dra. Catalina Ruales"
+        ],
+        "Cardiología": [
+          "Dr. Renato Riofrío",
+          "Dra. Pamela Ordóñez"
+        ],
+        "Gastroenterología": [
+          "Dr. Álvaro Mateus",
+          "Dra. Gabriela Albán"
+        ],
+        "Traumatología": [
+          "Dr. Patricio Jácome",
+          "Dra. Susana Cobo"
+        ],
+        "Otorrinolaringología": [
+          "Dr. Ernesto Carvajal"
+        ],
+        "Oftalmología": [
+          "Dra. Lorena Játiva"
+        ],
+        "Neumología": [
+          "Dr. Ramiro Solano"
+        ],
+        "Urología": [
+          "Dr. Gustavo Yánez"
+        ],
+        "Ginecología": [
+          "Dra. Marisol Granda",
+          "Dra. Cecilia Estrella"
+        ],
+        "Dermatología": [
+          "Dra. Pilar Espinosa"
+        ],
+        "Pediatría": [
+          "Dra. Anita Molina",
+          "Dr. Freddy Játiva"
+        ]
+      }
+    }
+  }
+}
